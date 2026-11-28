@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "net.withol.cavemod.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"NoiseBasedChunkGeneratorMixin",
+		"BlockBehaviourMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

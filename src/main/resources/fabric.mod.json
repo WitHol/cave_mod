@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "cave-mod",
+	"version": "${version}",
+	"name": "Cave Mod",
+	"description": "My cave mod",
+	"authors": [
+		"WitHol"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/cave-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.withol.cavemod.CaveMod"
+		]
+	},
+	"mixins": [
+		"cavemod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
